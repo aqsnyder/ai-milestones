@@ -3,7 +3,7 @@
 
 **A sourced, illustrated timeline of the moments artificial intelligence crossed a line** — from the first theorem-proving program to Deep Blue, AlphaGo, AlphaStar, protein folding and olympiad gold.
 
-**90 milestones** · 1950–2026 · every entry cites at least two sources · data last changed 2026-11-23 · last reviewed for new milestones 2026-11-23
+**91 milestones** · 1950–2026 · every entry cites at least two sources · data last changed 2026-11-23 · last reviewed for new milestones 2026-11-30
 
 [![Build](https://github.com/aqsnyder/ai-milestones/actions/workflows/build.yml/badge.svg)](https://github.com/aqsnyder/ai-milestones/actions/workflows/build.yml) [![Link check](https://github.com/aqsnyder/ai-milestones/actions/workflows/links.yml/badge.svg)](https://github.com/aqsnyder/ai-milestones/actions/workflows/links.yml)
 
@@ -20,10 +20,10 @@
 - [1990s](#1990s) (5)
 - [2000s](#2000s) (6)
 - [2010s](#2010s) (19)
-- [2020s](#2020s) (43)
+- [2020s](#2020s) (44)
 - [How this repo works](#how-this-repo-works)
 
-**Categories:** ♟️ Games & competitions (27) · 🧮 Mathematics, code & reasoning (27) · 🔬 Science (5) · 👁️ Vision & speech (5) · 💬 Language (9) · 🤖 Robotics & autonomy (10) · 🧱 Foundations (7)
+**Categories:** ♟️ Games & competitions (27) · 🧮 Mathematics, code & reasoning (28) · 🔬 Science (5) · 👁️ Vision & speech (5) · 💬 Language (9) · 🤖 Robotics & autonomy (10) · 🧱 Foundations (7)
 
 ## Humans vs. machines
 
@@ -1605,6 +1605,21 @@ Starting on 26 October 2026, OpenAI and then Anthropic each announced that one o
 **Why it matters:** If confirmed, AI will have overturned a central working assumption of complexity theory, though the speed-up is purely asymptotic and has no practical effect on solving real formulas.
 
 **Sources:** [A 2^o(n) Time Algorithm for 3-SAT (README)](https://github.com/anthropics/formal-math/blob/main/eth/README.md) (Anthropic (GitHub, formal-math)) · [The Exponential Time Refutation](https://blog.computationalcomplexity.org/2026/10/the-exponential-time-refutation.html) (Computational Complexity blog (Lance Fortnow)) · ['I'd rather shake a human hand': Scientist's bittersweet reaction as AI threatens to overturn his life's work](https://www.malaymail.com/news/tech-gadgets/2026/10/31/id-rather-shake-a-human-hand-scientists-bittersweet-reaction-as-ai-threatens-to-overturn-his-lifes-work/241266) (Malay Mail (AFP)) · [Exponential time hypothesis](https://en.wikipedia.org/wiki/Exponential_time_hypothesis) (Wikipedia)
+
+</td></tr></table>
+
+<a id="alpoge-claude-riemann-hypothesis"></a>
+<table><tr>
+<td valign="top">
+
+#### 🧮 Claude-assisted proof of the Riemann hypothesis is certified correct in Lean
+**November 20, 2026** · 🧮 Number theory · *Claude (Anthropic; exact model not disclosed), working with Levent Alpöge*
+
+On 20 November 2026 Levent Alpöge, a mathematician at Anthropic, released a proof of the Riemann hypothesis that he had developed over about six weeks with Anthropic's Claude, published as a Lean library of some 17 million lines resting only on Mathlib. The next day the Lean FRO and the Mathlib Initiative said they had full confidence it is correct: the theorem matches Mathlib's expert-vetted statement of the hypothesis, dozens of people compiled it, and Lean's kernel and several independent checkers accepted the proof. According to MIT's Andrew Sutherland's public record, as reported by The Next Web, the library also proves the Generalized Riemann Hypothesis for Dirichlet L-functions. No human-readable proof exists yet, and Alpöge has said he does not yet understand the argument.
+
+**Why it matters:** The most famous open problem in mathematics, posed in 1859, appears settled with decisive AI help, and settled by a machine-checked proof that no person can yet follow.
+
+**Sources:** [Lean verification of the Riemann Hypothesis](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) (Lean FRO and Mathlib Initiative (Lean community blog)) · [Math's holy grail, the Riemann hypothesis, appears solved with AI's help](https://www.sciencenews.org/article/riemann-hypothesis-solved-math-ai) (Science News) · [Lean and Mathlib certify Alpöge's Claude-assisted Riemann hypothesis proof](https://thenextweb.com/news/lean-mathlib-certify-riemann-hypothesis-proof-alpoge-claude) (The Next Web) · [A.I. Cracked the Riemann Hypothesis, the Most Famous Unsolved Math Problem. The Proof Is 17 Million Lines Long](https://www.smithsonianmag.com/innovation/ai-cracked-the-riemann-hypothesis-the-most-famous-unsolved-math-problem-the-proof-is-17-million-lines-long-180989939/) (Smithsonian Magazine) · [Did AI Just Help Solve A 167-Year-Old Math Problem? Here's What We Know So Far](https://www.forbes.com/sites/anishasircar/2026/11/24/did-ai-just-help-solve-a-167-year-old-math-problem-heres-what-we-know-so-far/) (Forbes)
 
 </td></tr></table>
 

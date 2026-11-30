@@ -2,6 +2,11 @@
 
 Content changes to the timeline, newest first. Routine rebuilds aren't listed.
 
+## 2026-11-30
+- Added: Claude-assisted proof of the Riemann hypothesis certified correct in Lean (Levent Alpöge, 20 Nov), moved from the watchlist after the Lean FRO and Mathlib Initiative's verification statement.
+- Watchlist: re-checked the unforced Navier-Stokes/Euler blowup claims (still unverified) and ARC Prize 2026 (results due 4 Dec).
+- Link check: the three reported timeouts (n-Category Café, ImageNet) were transient; no broken links.
+
 ## 2026-11-23
 - Weekly review: no new entries.
 - Watchlist: added Levent Alpöge's claimed Claude-assisted, Lean-only proof of the Riemann hypothesis and GRH (20 Nov), and the Alpöge–Buckmaster(–Coiculescu) claims of unforced Navier–Stokes and Euler blowup (20 Nov). Held until the primary papers and an independent verification report can be opened.

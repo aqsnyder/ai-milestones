@@ -3993,3 +3993,57 @@
     highest spin professionals use. Hirano reportedly said it could rank in the top ten among women, around
     50th among men. AP coverage (US News, 22 Apr) could not be opened. No free image found on Commons
     (not exhaustively checked).
+- id: alpoge-claude-riemann-hypothesis
+  date: '2026-11-20'
+  title: Claude-assisted proof of the Riemann hypothesis is certified correct in Lean
+  category: math
+  field: Number theory
+  system: Claude (Anthropic; exact model not disclosed), working with Levent Alpöge
+  summary: >-
+    On 20 November 2026 Levent Alpöge, a mathematician at Anthropic, released a proof of the Riemann
+    hypothesis that he had developed over about six weeks with Anthropic's Claude, published as a Lean
+    library of some 17 million lines resting only on Mathlib. The next day the Lean FRO and the Mathlib
+    Initiative said they had full confidence it is correct: the theorem matches Mathlib's expert-vetted
+    statement of the hypothesis, dozens of people compiled it, and Lean's kernel and several independent
+    checkers accepted the proof. According to MIT's Andrew Sutherland's public record, as reported by The
+    Next Web, the library also proves the Generalized Riemann Hypothesis for Dirichlet L-functions. No
+    human-readable proof exists yet, and Alpöge has said he does not yet understand the argument.
+  significance: >-
+    The most famous open problem in mathematics, posed in 1859, appears settled with decisive AI help,
+    and settled by a machine-checked proof that no person can yet follow.
+  image: null
+  sources:
+  - title: Lean verification of the Riemann Hypothesis
+    publisher: Lean FRO and Mathlib Initiative (Lean community blog)
+    url: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/
+    kind: primary
+  - title: Math's holy grail, the Riemann hypothesis, appears solved with AI's help
+    publisher: Science News
+    url: https://www.sciencenews.org/article/riemann-hypothesis-solved-math-ai
+    kind: news
+  - title: Lean and Mathlib certify Alpöge's Claude-assisted Riemann hypothesis proof
+    publisher: The Next Web
+    url: https://thenextweb.com/news/lean-mathlib-certify-riemann-hypothesis-proof-alpoge-claude
+    kind: news
+  - title: A.I. Cracked the Riemann Hypothesis, the Most Famous Unsolved Math Problem. The Proof Is 17 Million Lines Long
+    publisher: Smithsonian Magazine
+    url: https://www.smithsonianmag.com/innovation/ai-cracked-the-riemann-hypothesis-the-most-famous-unsolved-math-problem-the-proof-is-17-million-lines-long-180989939/
+    kind: news
+  - title: Did AI Just Help Solve A 167-Year-Old Math Problem? Here's What We Know So Far
+    publisher: Forbes
+    url: https://www.forbes.com/sites/anishasircar/2026/11/24/did-ai-just-help-solve-a-167-year-old-math-problem-heres-what-we-know-so-far/
+    kind: news
+  notes: >-
+    Added in the 2026-11-30 review (on the watchlist on 2026-11-23). Left unflagged because independent
+    formal verification is complete: the Lean FRO/Mathlib statement (21 Nov) lists four checks, including
+    the comparator and con-leche --compare tools and the con-leche and con-ron checkers, which come with a
+    formal proof relative to set theory. Forbes reports Michael Rubinstein's run used only Lean's three
+    standard axioms and that Scott Aaronson believes the proof correct. Alpöge's own note
+    (alpo.ge/remark.pdf), Sutherland's record (math.mit.edu/~drew/grh/, which TNW says lists 175,187
+    modules compiling with zero errors), Science, Scientific American and Wikipedia could not be opened.
+    Science News gives "250,000 pages" of mathematics. The Association for Human Mathematics objects that
+    no human can be responsible for or understand the document; Radziwiłł: "a formal proof that he does not
+    understand"; Kontorovich: "as robust as anything that we have". Clay Prize process has barely begun
+    (Forbes). Related: Alessandro Masullo's separate, unfinished all-human RH draft (not machine-checked).
+    Revisit when a human-readable account appears. Image suggestion: the public-domain portrait of Bernhard
+    Riemann on Commons (exact filename not confirmed this review).
