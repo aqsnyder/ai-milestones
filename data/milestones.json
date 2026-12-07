@@ -4206,5 +4206,76 @@
     ],
     "image_credit": null,
     "diagram_file": null
+  },
+  {
+    "id": "arc-prize-2026-arc-agi-2-grand-prize",
+    "date": "2026-12-04",
+    "title": "ARC-AGI-2 Grand Prize won as four open-source systems pass 85%",
+    "category": "math",
+    "field": "Abstract reasoning (ARC-AGI)",
+    "system": "Fields Model (Yi-Chia Chen), Tufa Labs and two other Kaggle teams",
+    "summary": "On 4 December 2026 the ARC Prize Foundation announced that four teams in its Kaggle competition had scored above the 85% Grand Prize bar on the private ARC-AGI-2 evaluation, running under Kaggle's compute limits with no internet access and open-sourcing their solutions. Yi-Chia Chen's Fields Model took first with 91.25%, ahead of Tufa Labs (90.00%) and teams scoring 87.22% and 85.56%; the winning private score a year earlier had been 24.03%. It is the first time the Grand Prize has been claimed. The harder, interactive ARC-AGI-3 Grand Prize was not won (best score 72.56%, Tufa Labs).",
+    "significance": "A benchmark built to be easy for people and hard for AI was beaten by small, open, compute-limited systems that anyone can run, which was the point of the prize's rules.",
+    "image": null,
+    "diagram": {
+      "type": "bars",
+      "title": "ARC Prize 2026, top private ARC-AGI-2 scores",
+      "unit": "%",
+      "max": 100,
+      "bars": [
+        {
+          "label": "Fields Model (Yi-Chia Chen)",
+          "value": 91.25,
+          "group": "ai"
+        },
+        {
+          "label": "Tufa Labs",
+          "value": 90.0,
+          "group": "ai"
+        },
+        {
+          "label": "\"I have an overfitting problem\"",
+          "value": 87.22,
+          "group": "ai"
+        },
+        {
+          "label": "okiek",
+          "value": 85.56,
+          "group": "ai"
+        },
+        {
+          "label": "Winning score, ARC Prize 2025",
+          "value": 24.03,
+          "group": "other"
+        }
+      ],
+      "reference": {
+        "value": 85,
+        "label": "Grand Prize bar"
+      },
+      "note": "Scores on the private evaluation as reported by the ARC Prize Foundation; partial credit counts."
+    },
+    "sources": [
+      {
+        "title": "ARC Prize 2026 Results and Analysis",
+        "publisher": "ARC Prize Foundation",
+        "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+        "kind": "primary"
+      },
+      {
+        "title": "ARC Prize 2026 Grand Prize finally won as four teams clear 85% on ARC-AGI-2",
+        "publisher": "N Globe",
+        "url": "https://nglobenews.com/en/article/arc-prize-2026-grand-prize-four-teams-85-percent-2026-12-06",
+        "kind": "news"
+      },
+      {
+        "title": "ARC Prize 2026 winners post 91.25% on ARC-AGI-2 and 72.56% on ARC-AGI-3",
+        "publisher": "Ground Truth",
+        "url": "https://groundtruth.day/news/arc-prize-2026-results-system-scores-2026-12-06.html",
+        "kind": "news"
+      }
+    ],
+    "image_credit": null,
+    "diagram_file": "assets/diagrams/arc-prize-2026-arc-agi-2-grand-prize.svg"
   }
 ]

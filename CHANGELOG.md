@@ -2,6 +2,11 @@
 
 Content changes to the timeline, newest first. Routine rebuilds aren't listed.
 
+## 2026-12-07
+- Added: ARC-AGI-2 Grand Prize won as four open-source, compute-limited systems pass 85% on the private evaluation (ARC Prize 2026 results, 4 Dec; Fields Model first at 91.25%). Moved from the watchlist.
+- Watchlist: added the OpenAI–Anthropic joint statement on AI-found weaknesses in deployed cryptography (5 Dec; methods withheld). Re-checked the unforced Navier–Stokes/Euler blowup claims: the Euler paper is now on arXiv, but neither result has been called verified by experts.
+- Link check: the three reported timeouts (n-Category Café, ImageNet) recur but are timeouts, not dead links; left as is.
+
 ## 2026-11-30
 - Added: Claude-assisted proof of the Riemann hypothesis certified correct in Lean (Levent Alpöge, 20 Nov), moved from the watchlist after the Lean FRO and Mathlib Initiative's verification statement.
 - Watchlist: re-checked the unforced Navier-Stokes/Euler blowup claims (still unverified) and ARC Prize 2026 (results due 4 Dec).

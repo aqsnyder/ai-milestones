@@ -3,7 +3,7 @@
 
 **A sourced, illustrated timeline of the moments artificial intelligence crossed a line** — from the first theorem-proving program to Deep Blue, AlphaGo, AlphaStar, protein folding and olympiad gold.
 
-**91 milestones** · 1950–2026 · every entry cites at least two sources · data last changed 2026-11-30 · last reviewed for new milestones 2026-11-30
+**92 milestones** · 1950–2026 · every entry cites at least two sources · data last changed 2026-11-30 · last reviewed for new milestones 2026-12-07
 
 [![Build](https://github.com/aqsnyder/ai-milestones/actions/workflows/build.yml/badge.svg)](https://github.com/aqsnyder/ai-milestones/actions/workflows/build.yml) [![Link check](https://github.com/aqsnyder/ai-milestones/actions/workflows/links.yml/badge.svg)](https://github.com/aqsnyder/ai-milestones/actions/workflows/links.yml)
 
@@ -20,10 +20,10 @@
 - [1990s](#1990s) (5)
 - [2000s](#2000s) (6)
 - [2010s](#2010s) (19)
-- [2020s](#2020s) (44)
+- [2020s](#2020s) (45)
 - [How this repo works](#how-this-repo-works)
 
-**Categories:** ♟️ Games & competitions (27) · 🧮 Mathematics, code & reasoning (28) · 🔬 Science (5) · 👁️ Vision & speech (5) · 💬 Language (9) · 🤖 Robotics & autonomy (10) · 🧱 Foundations (7)
+**Categories:** ♟️ Games & competitions (27) · 🧮 Mathematics, code & reasoning (29) · 🔬 Science (5) · 👁️ Vision & speech (5) · 💬 Language (9) · 🤖 Robotics & autonomy (10) · 🧱 Foundations (7)
 
 ## Humans vs. machines
 
@@ -1620,6 +1620,26 @@ On 20 November 2026 Levent Alpöge, a mathematician at Anthropic, released a pro
 **Why it matters:** The most famous open problem in mathematics, posed in 1859, appears settled with decisive AI help, and settled by a machine-checked proof that no person can yet follow.
 
 **Sources:** [Lean verification of the Riemann Hypothesis](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) (Lean FRO and Mathlib Initiative (Lean community blog)) · [Math's holy grail, the Riemann hypothesis, appears solved with AI's help](https://www.sciencenews.org/article/riemann-hypothesis-solved-math-ai) (Science News) · [Lean and Mathlib certify Alpöge's Claude-assisted Riemann hypothesis proof](https://thenextweb.com/news/lean-mathlib-certify-riemann-hypothesis-proof-alpoge-claude) (The Next Web) · [A.I. Cracked the Riemann Hypothesis, the Most Famous Unsolved Math Problem. The Proof Is 17 Million Lines Long](https://www.smithsonianmag.com/innovation/ai-cracked-the-riemann-hypothesis-the-most-famous-unsolved-math-problem-the-proof-is-17-million-lines-long-180989939/) (Smithsonian Magazine) · [Did AI Just Help Solve A 167-Year-Old Math Problem? Here's What We Know So Far](https://www.forbes.com/sites/anishasircar/2026/11/24/did-ai-just-help-solve-a-167-year-old-math-problem-heres-what-we-know-so-far/) (Forbes)
+
+</td></tr></table>
+
+<a id="arc-prize-2026-arc-agi-2-grand-prize"></a>
+<table><tr>
+<td valign="top">
+
+#### 🧮 ARC-AGI-2 Grand Prize won as four open-source systems pass 85%
+**December 4, 2026** · 🧮 Abstract reasoning (ARC-AGI) · *Fields Model (Yi-Chia Chen), Tufa Labs and two other Kaggle teams*
+
+On 4 December 2026 the ARC Prize Foundation announced that four teams in its Kaggle competition had scored above the 85% Grand Prize bar on the private ARC-AGI-2 evaluation, running under Kaggle's compute limits with no internet access and open-sourcing their solutions. Yi-Chia Chen's Fields Model took first with 91.25%, ahead of Tufa Labs (90.00%) and teams scoring 87.22% and 85.56%; the winning private score a year earlier had been 24.03%. It is the first time the Grand Prize has been claimed. The harder, interactive ARC-AGI-3 Grand Prize was not won (best score 72.56%, Tufa Labs).
+
+**Why it matters:** A benchmark built to be easy for people and hard for AI was beaten by small, open, compute-limited systems that anyone can run, which was the point of the prize's rules.
+
+**Sources:** [ARC Prize 2026 Results and Analysis](https://arcprize.org/blog/arc-prize-2026-results-analysis) (ARC Prize Foundation) · [ARC Prize 2026 Grand Prize finally won as four teams clear 85% on ARC-AGI-2](https://nglobenews.com/en/article/arc-prize-2026-grand-prize-four-teams-85-percent-2026-12-06) (N Globe) · [ARC Prize 2026 winners post 91.25% on ARC-AGI-2 and 72.56% on ARC-AGI-3](https://groundtruth.day/news/arc-prize-2026-results-system-scores-2026-12-06.html) (Ground Truth)
+
+<details><summary>📊 Chart: ARC Prize 2026, top private ARC-AGI-2 scores</summary><br>
+<img src="assets/diagrams/arc-prize-2026-arc-agi-2-grand-prize.svg" width="460" alt="Bar chart, ARC Prize 2026, top private ARC-AGI-2 scores: Fields Model (Yi-Chia Chen) 91.25%; Tufa Labs 90%; &quot;I have an overfitting problem&quot; 87.22%; okiek 85.56%; Winning score, ARC Prize 2025 24.03%; Grand Prize bar 85%."><br>
+<sub>Plots figures from this entry's sources · CC0 · <a href="MAINTAINING.md#images-and-diagrams">about charts</a></sub>
+</details>
 
 </td></tr></table>
 

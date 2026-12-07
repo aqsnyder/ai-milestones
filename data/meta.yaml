@@ -1,7 +1,7 @@
 # Read and updated by the weekly review (see MAINTAINING.md).
 
 # Date of the last completed review for new milestones (YYYY-MM-DD).
-last_reviewed: "2026-11-30"
+last_reviewed: "2026-12-07"
 
 # Candidates that are not ready to be added yet, and what would settle them.
 # Re-check each one every week; add it once it clears the bar, or drop it if it fizzles.
@@ -12,7 +12,7 @@ watchlist:
       - https://thenextweb.com/news/navier-stokes-blow-up-without-force-buckmaster-alpoge
       - https://github.com/tristanbuckmaster/navier-stokes/
       - https://cims.nyu.edu/~tristanb/cc.pdf
-    waiting_for: "Open the papers (blocked on 2026-11-23) and expert assessment. Tao: the Euler result is the most digested; the Navier-Stokes write-up is technically human-readable with a broadly clear strategy but needs a professional rewrite. TNW notes a numerical certificate checked outside the formalization. Decide then whether these are new entries or an update to openai-navier-stokes-blowup-claim. Re-checked 2026-11-30: still described as unverified in coverage; TNW article, cc.pdf and Tao's post could not be opened."
+    waiting_for: "Open the papers (blocked on 2026-11-23) and expert assessment. Tao: the Euler result is the most digested; the Navier-Stokes write-up is technically human-readable with a broadly clear strategy but needs a professional rewrite. TNW notes a numerical certificate checked outside the formalization. Decide then whether these are new entries or an update to openai-navier-stokes-blowup-claim. Re-checked 2026-11-30: still described as unverified in coverage; TNW article, cc.pdf and Tao's post could not be opened. Re-checked 2026-12-07: the Euler paper is now on arXiv (arxiv.org/abs/2611.26772, Alpöge, Buckmaster, Coiculescu; says Claude and Codex were used throughout and links a Lean formalization at github.com/mcoiculescu/EulerBlowupPublic). Per TNW (opened), the Navier-Stokes proof relies on a numerical certificate not yet released and checked outside Lean. No expert has called either result verified; Tao's December posts do not address them. Scientific American's 'AI just solved the real Navier-Stokes problem' could not be opened."
   - candidate: "Same OpenAI announcement (26 Oct 2026): a proof of Sogge's local smoothing conjecture in all dimensions (which would settle the Kakeya and Stein restriction conjectures in all dimensions), with a Lean proof; and existence proofs for four-dimensional gauge theories including pure Yang-Mills and QCD (not the mass gap), held back while a physics group led by David Gross writes it up"
     sources:
       - https://thenextweb.com/news/openai-exponential-time-hypothesis-false-kakeya-yang-mills
@@ -47,5 +47,10 @@ watchlist:
     waiting_for: "Primary sources (organiser results) and confirmation that the comparison to human records is like for like."
   - candidate: "ICPC World Finals 2026 (reported postponed)"
     waiting_for: "The contest to take place; add an entry if AI systems beat the top human teams."
-  - candidate: "Frontier benchmark thresholds in 2026 (ARC-AGI, FrontierMath, Humanity's Last Exam)"
-    waiting_for: "Include only a threshold the field treats as a landmark, e.g. a prize-winning ARC Prize score. ARC Prize 2026 closed to submissions on 2 Nov; results are due 4 Dec 2026 (arcprize.org/competitions/2026). Re-check then (still pending on 2026-11-30)."
+  - candidate: "OpenAI and Anthropic joint statement (5 Dec 2026): unreleased models separately found weaknesses in the mathematics of some cryptography in use today; one finding (an Anthropic paper on theoretical weaknesses in two post-quantum algorithms, reportedly including ML-KEM) is public, the other is withheld. The companies say NIST's post-quantum standards are unaffected and there is no immediate threat; NSA, CISA and ONCD issued a related statement"
+    sources:
+      - https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/
+      - https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/
+      - https://openai.com/index/joint-statement-recent-advances-cryptography/
+      - https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities
+    waiting_for: "Methods are withheld, so outside cryptographers cannot check the main finding. Add once a concrete, independently confirmed result is public (e.g. the Anthropic paper assessed by cryptographers). The OpenAI and CISA pages could not be opened on 2026-12-07; TechCrunch and CyberScoop were. Note the apparent tension between 'weaknesses in two post-quantum algorithms' (CyberScoop) and 'do not affect NIST's post-quantum standards'; resolve from the primary texts."
