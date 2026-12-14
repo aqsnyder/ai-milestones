@@ -2,6 +2,12 @@
 
 Content changes to the timeline, newest first. Routine rebuilds aren't listed.
 
+## 2026-12-14
+- Added: Claude produces a claimed counterexample to the invariant subspace problem on Hilbert space (Anthropic, 2 Dec; Lean-checked, flagged under review).
+- Added: OpenAI model claims to disprove the smooth four-dimensional Poincaré conjecture (4 Dec; Lean proof of existence of an exotic four-sphere passes outside checks, flagged under review).
+- Watchlist: added the anonymous Lean proof of resolution of singularities posted by Bhatt and Kollár (7 Dec; AI role unconfirmed) and the number-theory batch (Alpöge's Claude-assisted abc and related claims, 7 Dec; OpenAI's 12 manuscripts, 12 Dec). Updated the Yang–Mills item with Quanta's 9 Dec report of short-distance constructions. Navier–Stokes/Euler blowup claims still unverified.
+- Fixed broken links: the AlphaGo Zero and AlphaZero papers now point to their DOIs instead of UCL Discovery records (server errors), and the MYCIN chapter to Columbia's impact.dbmi mirror (expired certificate on the old host). n-Category Café and ImageNet timeouts recur; left as is.
+
 ## 2026-12-07
 - Added: ARC-AGI-2 Grand Prize won as four open-source, compute-limited systems pass 85% on the private evaluation (ARC Prize 2026 results, 4 Dec; Fields Model first at 91.25%). Moved from the watchlist.
 - Watchlist: added the OpenAI–Anthropic joint statement on AI-found weaknesses in deployed cryptography (5 Dec; methods withheld). Re-checked the unforced Navier–Stokes/Euler blowup claims: the Euler paper is now on arXiv, but neither result has been called verified by experts.

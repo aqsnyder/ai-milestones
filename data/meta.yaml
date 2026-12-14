@@ -1,7 +1,7 @@
 # Read and updated by the weekly review (see MAINTAINING.md).
 
 # Date of the last completed review for new milestones (YYYY-MM-DD).
-last_reviewed: "2026-12-07"
+last_reviewed: "2026-12-14"
 
 # Candidates that are not ready to be added yet, and what would settle them.
 # Re-check each one every week; add it once it clears the bar, or drop it if it fizzles.
@@ -12,13 +12,13 @@ watchlist:
       - https://thenextweb.com/news/navier-stokes-blow-up-without-force-buckmaster-alpoge
       - https://github.com/tristanbuckmaster/navier-stokes/
       - https://cims.nyu.edu/~tristanb/cc.pdf
-    waiting_for: "Open the papers (blocked on 2026-11-23) and expert assessment. Tao: the Euler result is the most digested; the Navier-Stokes write-up is technically human-readable with a broadly clear strategy but needs a professional rewrite. TNW notes a numerical certificate checked outside the formalization. Decide then whether these are new entries or an update to openai-navier-stokes-blowup-claim. Re-checked 2026-11-30: still described as unverified in coverage; TNW article, cc.pdf and Tao's post could not be opened. Re-checked 2026-12-07: the Euler paper is now on arXiv (arxiv.org/abs/2611.26772, Alpöge, Buckmaster, Coiculescu; says Claude and Codex were used throughout and links a Lean formalization at github.com/mcoiculescu/EulerBlowupPublic). Per TNW (opened), the Navier-Stokes proof relies on a numerical certificate not yet released and checked outside Lean. No expert has called either result verified; Tao's December posts do not address them. Scientific American's 'AI just solved the real Navier-Stokes problem' could not be opened."
+    waiting_for: "Open the papers (blocked on 2026-11-23) and expert assessment. Tao: the Euler result is the most digested; the Navier-Stokes write-up is technically human-readable with a broadly clear strategy but needs a professional rewrite. TNW notes a numerical certificate checked outside the formalization. Decide then whether these are new entries or an update to openai-navier-stokes-blowup-claim. Re-checked 2026-11-30: still described as unverified in coverage; TNW article, cc.pdf and Tao's post could not be opened. Re-checked 2026-12-07: the Euler paper is now on arXiv (arxiv.org/abs/2611.26772, Alpöge, Buckmaster, Coiculescu; says Claude and Codex were used throughout and links a Lean formalization at github.com/mcoiculescu/EulerBlowupPublic). Per TNW (opened), the Navier-Stokes proof relies on a numerical certificate not yet released and checked outside Lean. No expert has called either result verified; Tao's December posts do not address them. Scientific American's 'AI just solved the real Navier-Stokes problem' could not be opened. Re-checked 2026-12-14: coverage still calls both claims unverified; no expert verdict found."
   - candidate: "Same OpenAI announcement (26 Oct 2026): a proof of Sogge's local smoothing conjecture in all dimensions (which would settle the Kakeya and Stein restriction conjectures in all dimensions), with a Lean proof; and existence proofs for four-dimensional gauge theories including pure Yang-Mills and QCD (not the mass gap), held back while a physics group led by David Gross writes it up"
     sources:
       - https://thenextweb.com/news/openai-exponential-time-hypothesis-false-kakeya-yang-mills
       - https://interestingengineering.com/ai-robotics/openai-proofs-math-computing-physics
       - https://www.aljazeera.com/economy/2026/10/27/ai-makes-discoveries-in-mathematics-computer-science-physics-openai-says
-    waiting_for: "The ETH claim from the same announcement was added on 2026-11-16 (flagged under review). Open the primary OpenAI material (its post failed to load again on 2026-11-16) and expert assessment (harmonic analysts for Kakeya; the Gross group for the physics). Harmonic analyst Alex Iosevich called the Kakeya result historic (Al Jazeera)."
+    waiting_for: "The ETH claim from the same announcement was added on 2026-11-16 (flagged under review). Open the primary OpenAI material (its post failed to load again on 2026-11-16) and expert assessment (harmonic analysts for Kakeya; the Gross group for the physics). Harmonic analyst Alex Iosevich called the Kakeya result historic (Al Jazeera). Re-checked 2026-12-14: Quanta (9 Dec, 'AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem', opened) reports two constructions of Yang-Mills theory at short distances only, neither proving the mass gap: OpenAI's (Lean code posted 10 Nov; an AI-written human-readable version released 25 Nov by a committee of physicists) and a roughly 1,400-page Claude-assisted proof by Sussman and Alpöge (posted 9 Nov, Lean version 20 Nov). Imbrie called the short-distance step a 'huge accomplishment'; others called the long-distance part soft. Human-readable versions are still being checked. Consider a Yang-Mills entry once a specialist write-up or primary repository can be opened (github.com/yang-mills-group/YM, not opened)."
   - candidate: "Axiom announces (26 Oct 2026) a complete Lean formalization of the Classification of Finite Simple Groups (first-generation proof), about 43.1 million lines in 24 days, finding and patching a gap in Walter's 1986 Unbalanced Group Theorem proof and a false lemma in Aschbacher-Smith's quasithin work"
     sources:
       - https://axiommath.ai/research/the-enormous-theorem-formalized/
@@ -38,6 +38,18 @@ watchlist:
     sources:
       - https://en.wikipedia.org/wiki/OpenAI_bulk_release_of_mathematical_papers
     waiting_for: "Expert verification reported by a reputable outlet. Some of the release's Lean formalizations reportedly prove weaker statements than the papers claim."
+  - candidate: "Resolution of singularities and semistable reduction in positive and mixed characteristic: Bhargav Bhatt and János Kollár posted (7 Dec 2026) an anonymous ~4.5-million-line Lean proof sent to them, with LLM-written papers reconstructing the argument; previously known only up to dimension three"
+    sources:
+      - https://math.ias.edu/~bhatt/resolutions
+      - https://aixiv.online/abs/2612.02558
+      - https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/
+    waiting_for: "Confirmation that AI produced the proof (the Bhatt-Kollár message as quoted does not say so; Quanta mentions only LLM-written expository papers) and an expert check that the Lean statement has the expected generality. Kollár says he knows the sender. The IAS page was not opened (2026-12-14)."
+  - candidate: "Number theory batch: Levent Alpöge (Anthropic) says (7 Dec 2026, on X) he and an anonymous colleague, heavily using Claude, solved at least eight major problems including the abc conjecture, releasing 41 formal Lean statements but not the proofs; OpenAI then posted (12 Dec) 12 manuscripts from an internal model on abc, Vojta, Schanuel, Mumford-Tate, Leopoldt and the extended Riemann hypothesis for Dedekind zeta functions, saying results were checked in Lean"
+    sources:
+      - https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/
+      - https://github.com/openai/math/blob/main/history.md
+      - https://wisevoter.com/world/2026/12/12/openai-internal-model-solves-math-problems
+    waiting_for: "Alpöge's proofs to be released, and for OpenAI's Lean proofs to be independently built and their statements checked by the Lean community (as with the Riemann hypothesis entry), plus expert comment. Decide then which results get their own entries; the abc conjecture is the headline."
   - candidate: "TU Delft's autonomous drone beats three former Drone Champions League world champions at the A2RL race in Abu Dhabi (April 2025), on organiser-designed hardware and track with a single camera"
     sources:
       - https://mavlab.tudelft.nl/dronerace-defeating-champions/

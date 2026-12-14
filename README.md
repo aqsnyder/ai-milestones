@@ -3,7 +3,7 @@
 
 **A sourced, illustrated timeline of the moments artificial intelligence crossed a line** — from the first theorem-proving program to Deep Blue, AlphaGo, AlphaStar, protein folding and olympiad gold.
 
-**92 milestones** · 1950–2026 · every entry cites at least two sources · data last changed 2026-12-07 · last reviewed for new milestones 2026-12-07
+**94 milestones** · 1950–2026 · every entry cites at least two sources · data last changed 2026-12-07 · last reviewed for new milestones 2026-12-14
 
 [![Build](https://github.com/aqsnyder/ai-milestones/actions/workflows/build.yml/badge.svg)](https://github.com/aqsnyder/ai-milestones/actions/workflows/build.yml) [![Link check](https://github.com/aqsnyder/ai-milestones/actions/workflows/links.yml/badge.svg)](https://github.com/aqsnyder/ai-milestones/actions/workflows/links.yml)
 
@@ -20,10 +20,10 @@
 - [1990s](#1990s) (5)
 - [2000s](#2000s) (6)
 - [2010s](#2010s) (19)
-- [2020s](#2020s) (45)
+- [2020s](#2020s) (47)
 - [How this repo works](#how-this-repo-works)
 
-**Categories:** ♟️ Games & competitions (27) · 🧮 Mathematics, code & reasoning (29) · 🔬 Science (5) · 👁️ Vision & speech (5) · 💬 Language (9) · 🤖 Robotics & autonomy (10) · 🧱 Foundations (7)
+**Categories:** ♟️ Games & competitions (27) · 🧮 Mathematics, code & reasoning (31) · 🔬 Science (5) · 👁️ Vision & speech (5) · 💬 Language (9) · 🤖 Robotics & autonomy (10) · 🧱 Foundations (7)
 
 ## Humans vs. machines
 
@@ -246,7 +246,7 @@ MYCIN, built at Stanford in the 1970s by Edward Shortliffe with Bruce Buchanan a
 
 **Why it matters:** In a landmark blinded comparison, a rule-based program performed as well as or better than medical specialists, the high point of the expert-system approach that DENDRAL had started in the 1960s.
 
-**Sources:** [An Evaluation of MYCIN's Advice (Ch. 31 of Buchanan & Shortliffe, Rule-Based Expert Systems, 1984; edited from JAMA 242:1279-1282, 1979)](https://people.dbmi.columbia.edu/~ehs7001/Buchanan-Shortliffe-1984/Chapter-31.pdf) (Columbia DBMI (book chapter hosted by E. H. Shortliffe)) · [Yu et al., MYCIN meningitis therapy evaluation, JAMA 242:1279-1282 (1979)](https://doi.org/10.1001/jama.1979.03300120033020) (JAMA) · [Mycin](https://en.wikipedia.org/wiki/Mycin) (Wikipedia) · [Dendral](https://en.wikipedia.org/wiki/Dendral) (Wikipedia)
+**Sources:** [An Evaluation of MYCIN's Advice (Ch. 31 of Buchanan & Shortliffe, Rule-Based Expert Systems, 1984; edited from JAMA 242:1279-1282, 1979)](https://impact.dbmi.columbia.edu/~ehs7001/Buchanan-Shortliffe-1984/Chapter-31.pdf) (Columbia DBMI (book chapter hosted by E. H. Shortliffe)) · [Yu et al., MYCIN meningitis therapy evaluation, JAMA 242:1279-1282 (1979)](https://doi.org/10.1001/jama.1979.03300120033020) (JAMA) · [Mycin](https://en.wikipedia.org/wiki/Mycin) (Wikipedia) · [Dendral](https://en.wikipedia.org/wiki/Dendral) (Wikipedia)
 
 <details><summary>📊 Chart: Prescriptions rated acceptable by outside specialists (10 meningitis cases)</summary><br>
 <img src="assets/diagrams/mycin-meningitis-evaluation.svg" width="460" alt="Bar chart, Prescriptions rated acceptable by outside specialists (10 meningitis cases): MYCIN 65%; Stanford faculty, best 62.5%; Stanford faculty, lowest 42.5%."><br>
@@ -750,7 +750,7 @@ DeepMind's AlphaGo Zero learned Go entirely by playing against itself. It starte
 
 **Why it matters:** Showed that superhuman skill in a famously hard domain could be reached with no human knowledge beyond the rules.
 
-**Sources:** [AlphaGo Zero: Starting from scratch](https://deepmind.google/blog/alphago-zero-starting-from-scratch/) (Google DeepMind) · [Mastering the game of Go without human knowledge (Nature 550, 354-359)](https://discovery.ucl.ac.uk/id/eprint/10045895/) (Nature (record via UCL Discovery)) · [AlphaGo](https://en.wikipedia.org/wiki/AlphaGo) (Wikipedia)
+**Sources:** [AlphaGo Zero: Starting from scratch](https://deepmind.google/blog/alphago-zero-starting-from-scratch/) (Google DeepMind) · [Mastering the game of Go without human knowledge (Nature 550, 354-359)](https://doi.org/10.1038/nature24270) (Nature) · [AlphaGo](https://en.wikipedia.org/wiki/AlphaGo) (Wikipedia)
 
 </td></tr></table>
 
@@ -765,7 +765,7 @@ DeepMind's AlphaZero generalized the AlphaGo Zero method: one algorithm, given o
 
 **Why it matters:** A single general-purpose self-learning algorithm became the strongest player of three different classic games, beating decades of hand-tuned engines.
 
-**Sources:** [Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm](https://arxiv.org/abs/1712.01815v1) (arXiv (Silver et al.)) · [A general reinforcement learning algorithm that masters chess, shogi, and Go through self-play (Science 362(6419):1140-1144)](https://discovery.ucl.ac.uk/id/eprint/10069050/) (Science (record via UCL Discovery)) · [AlphaZero](https://en.wikipedia.org/wiki/AlphaZero) (Wikipedia)
+**Sources:** [Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm](https://arxiv.org/abs/1712.01815v1) (arXiv (Silver et al.)) · [A general reinforcement learning algorithm that masters chess, shogi, and Go through self-play (Science 362(6419):1140-1144)](https://doi.org/10.1126/science.aar6404) (Science) · [AlphaZero](https://en.wikipedia.org/wiki/AlphaZero) (Wikipedia)
 
 <details><summary>📊 Chart: AlphaZero match results</summary><br>
 <img src="assets/diagrams/alphazero-chess-shogi-go.svg" width="460" alt="Chart, AlphaZero match results. Chess vs. Stockfish 8, 2017 preprint (100 games): 28 alphazero wins, 72 draws, 0 opponent wins; Chess vs. Stockfish, 2018 Science paper (1,000 games): 155 alphazero wins, 839 draws, 6 opponent wins; Shogi vs. Elmo, 2017 preprint (100 games): 90 alphazero wins, 2 draws, 8 opponent wins."><br>
@@ -1623,6 +1623,23 @@ On 20 November 2026 Levent Alpöge, a mathematician at Anthropic, released a pro
 
 </td></tr></table>
 
+<a id="claude-invariant-subspace-counterexample"></a>
+<table><tr>
+<td valign="top">
+
+#### 🧮 Claude produces a claimed counterexample to the invariant subspace problem
+**December 2, 2026** · 🧮 Functional analysis · *Unreleased internal Claude research model (Anthropic)*
+
+On 2 December 2026 Anthropic posted a preprint describing a bounded linear operator on the Hilbert space ℓ² whose only closed invariant subspaces are the zero subspace and the whole space, which would answer the invariant subspace problem in the negative for separable Hilbert spaces. Anthropic says an internal Claude model produced the proof and that its researchers checked the argument and helped present it; the preprint is labelled primarily AI-generated. A Lean 4 formalization accompanies it and was reported to pass Lean's kernel and two external checkers with no extra axioms. Terence Tao told Quanta the construction is "surprisingly elementary" while he was still working through the proof; no specialist verdict has been published.
+
+⚠️ **Claim under review:** experts have not yet verified this result.
+
+**Why it matters:** The Hilbert space case is arguably the best-known open question in operator theory; it had been settled for some other Banach spaces but not for this one, and two 2023 human preprints had claimed the opposite answer.
+
+**Sources:** [A counterexample to the invariant subspace problem on ℓ² (preprint 2612.00240)](https://hexagonmath.org/abs/2612.00240) (Anthropic (via Hexagon Math)) · [The AI Avalanche Continues to Sweep Over Math](https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/) (Quanta Magazine) · [Report on Anthropic's Claude counterexample to the invariant subspace problem (2 Dec 2026)](https://interestingengineering.com/culture/claude-counterexample-hilbert-space-invariant-subspace-problem) (Interesting Engineering) · [Invariant subspace problem](https://en.wikipedia.org/wiki/Invariant_subspace_problem) (Wikipedia)
+
+</td></tr></table>
+
 <a id="arc-prize-2026-arc-agi-2-grand-prize"></a>
 <table><tr>
 <td valign="top">
@@ -1640,6 +1657,23 @@ On 4 December 2026 the ARC Prize Foundation announced that four teams in its Kag
 <img src="assets/diagrams/arc-prize-2026-arc-agi-2-grand-prize.svg" width="460" alt="Bar chart, ARC Prize 2026, top private ARC-AGI-2 scores: Fields Model (Yi-Chia Chen) 91.25%; Tufa Labs 90%; &quot;I have an overfitting problem&quot; 87.22%; okiek 85.56%; Winning score, ARC Prize 2025 24.03%; Grand Prize bar 85%."><br>
 <sub>Plots figures from this entry's sources · CC0 · <a href="MAINTAINING.md#images-and-diagrams">about charts</a></sub>
 </details>
+
+</td></tr></table>
+
+<a id="openai-smooth-4d-poincare-disproof"></a>
+<table><tr>
+<td valign="top">
+
+#### 🧮 OpenAI model claims to disprove the smooth four-dimensional Poincaré conjecture
+**December 4, 2026** · 🧮 Geometric topology · *Unreleased internal OpenAI model*
+
+On 4 December 2026 OpenAI posted six manuscripts from an unreleased internal model giving two routes, one through Khovanov homology and one through nonabelian monopoles, to exotic four-spheres: smooth manifolds that are homeomorphic to the ordinary four-sphere but not diffeomorphic to it, which would make the smooth four-dimensional Poincaré conjecture false. The accompanying Lean proof covers only the existence of one such manifold; outside projects rebuilt it and reported by 6 December that it passes Lean's kernel and independent checkers, and Google DeepMind's Formal Conjectures list marked the problem solved on 7 December. The manuscripts' wider claims, such as infinitely many examples, are not formalized, and topologists told Nature they had only begun to check them.
+
+⚠️ **Claim under review:** experts have not yet verified this result.
+
+**Why it matters:** Smale settled the generalized Poincaré conjecture in dimensions five and up, Freedman the topological four-dimensional case and Perelman the three-dimensional one, leaving the smooth four-dimensional case as the last open piece of the family.
+
+**Sources:** [Release history (4 December 2026 entry, family 381)](https://github.com/openai/math/blob/main/history.md) (OpenAI (GitHub, openai/math)) · [Exotic four-spheres detected by Khovanov homology (README)](https://raw.githubusercontent.com/openai/math/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/README.md) (OpenAI (GitHub, openai/math)) · [OpenAI says its AI disproved the smooth 4D Poincaré conjecture](https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof) (The Next Web) · [The AI Avalanche Continues to Sweep Over Math](https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/) (Quanta Magazine)
 
 </td></tr></table>
 

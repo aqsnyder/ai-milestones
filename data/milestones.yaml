@@ -444,7 +444,7 @@
       An Evaluation of MYCIN's Advice (Ch. 31 of Buchanan & Shortliffe, Rule-Based Expert Systems, 1984;
       edited from JAMA 242:1279-1282, 1979)
     publisher: Columbia DBMI (book chapter hosted by E. H. Shortliffe)
-    url: https://people.dbmi.columbia.edu/~ehs7001/Buchanan-Shortliffe-1984/Chapter-31.pdf
+    url: https://impact.dbmi.columbia.edu/~ehs7001/Buchanan-Shortliffe-1984/Chapter-31.pdf
     kind: paper
   - title: Yu et al., MYCIN meningitis therapy evaluation, JAMA 242:1279-1282 (1979)
     publisher: JAMA
@@ -1644,8 +1644,8 @@
     url: https://deepmind.google/blog/alphago-zero-starting-from-scratch/
     kind: primary
   - title: Mastering the game of Go without human knowledge (Nature 550, 354-359)
-    publisher: Nature (record via UCL Discovery)
-    url: https://discovery.ucl.ac.uk/id/eprint/10045895/
+    publisher: Nature
+    url: https://doi.org/10.1038/nature24270
     kind: paper
   - title: AlphaGo
     publisher: Wikipedia
@@ -1720,8 +1720,8 @@
   - title: >-
       A general reinforcement learning algorithm that masters chess, shogi, and Go through self-play (Science
       362(6419):1140-1144)
-    publisher: Science (record via UCL Discovery)
-    url: https://discovery.ucl.ac.uk/id/eprint/10069050/
+    publisher: Science
+    url: https://doi.org/10.1126/science.aar6404
     kind: paper
   - title: AlphaZero
     publisher: Wikipedia
@@ -4113,3 +4113,102 @@
     are for whole systems (model plus harness) and include partial credit. ARC-AGI-3 scores measure action
     efficiency relative to humans, not games solved. ARC-AGI-4 is due in Q1 2027. Category math follows
     the o3 ARC-AGI entry.
+
+- id: claude-invariant-subspace-counterexample
+  date: '2026-12-02'
+  title: Claude produces a claimed counterexample to the invariant subspace problem
+  category: math
+  field: Functional analysis
+  status: under-review
+  system: Unreleased internal Claude research model (Anthropic)
+  summary: >-
+    On 2 December 2026 Anthropic posted a preprint describing a bounded linear operator on the Hilbert
+    space ℓ² whose only closed invariant subspaces are the zero subspace and the whole space, which would
+    answer the invariant subspace problem in the negative for separable Hilbert spaces. Anthropic says an
+    internal Claude model produced the proof and that its researchers checked the argument and helped
+    present it; the preprint is labelled primarily AI-generated. A Lean 4 formalization accompanies it and
+    was reported to pass Lean's kernel and two external checkers with no extra axioms. Terence Tao told
+    Quanta the construction is "surprisingly elementary" while he was still working through the proof; no
+    specialist verdict has been published.
+  significance: >-
+    The Hilbert space case is arguably the best-known open question in operator theory; it had been
+    settled for some other Banach spaces but not for this one, and two 2023 human preprints had claimed
+    the opposite answer.
+  image: null
+  sources:
+  - title: A counterexample to the invariant subspace problem on ℓ² (preprint 2612.00240)
+    publisher: Anthropic (via Hexagon Math)
+    url: https://hexagonmath.org/abs/2612.00240
+    kind: primary
+  - title: The AI Avalanche Continues to Sweep Over Math
+    publisher: Quanta Magazine
+    url: https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/
+    kind: news
+  - title: Report on Anthropic's Claude counterexample to the invariant subspace problem (2 Dec 2026)
+    publisher: Interesting Engineering
+    url: https://interestingengineering.com/culture/claude-counterexample-hilbert-space-invariant-subspace-problem
+    kind: news
+  - title: Invariant subspace problem
+    publisher: Wikipedia
+    url: https://en.wikipedia.org/wiki/Invariant_subspace_problem
+    kind: reference
+  notes: >-
+    Added in the 2026-12-14 review, flagged under review: the Lean proof is machine-checked, but outside
+    operator theorists have not yet assessed the paper. Interesting Engineering (2 Dec) says the paper dates
+    the model's proof to 14 November 2026 and that Anthropic researchers read the argument. XenoSpectrum
+    reports the Lean files are in github.com/anthropics/formal-math (folder isp-hilbert-spaces), that CI ran
+    a Comparator statement check and a nanoda re-check, and that DEVIATIONS.md lists where the Lean and paper
+    proofs differ; GitHub pages could not be opened (robots). Wikipedia (opened 14 Dec) did not yet mention
+    the claim and lists the Enflo (arXiv:2305.15442) and Neville (arXiv:2307.08176) preprints claiming a
+    positive answer. Upgrade
+    once a specialist assessment appears. No free image found.
+
+- id: openai-smooth-4d-poincare-disproof
+  date: '2026-12-04'
+  title: OpenAI model claims to disprove the smooth four-dimensional Poincaré conjecture
+  category: math
+  field: Geometric topology
+  status: under-review
+  system: Unreleased internal OpenAI model
+  summary: >-
+    On 4 December 2026 OpenAI posted six manuscripts from an unreleased internal model giving two routes,
+    one through Khovanov homology and one through nonabelian monopoles, to exotic four-spheres: smooth
+    manifolds that are homeomorphic to the ordinary four-sphere but not diffeomorphic to it, which would
+    make the smooth four-dimensional Poincaré conjecture false. The accompanying Lean proof covers only the
+    existence of one such manifold; outside projects rebuilt it and reported by 6 December that it passes
+    Lean's kernel and independent checkers, and Google DeepMind's Formal Conjectures list marked the problem
+    solved on 7 December. The manuscripts' wider claims, such as infinitely many examples, are not
+    formalized, and topologists told Nature they had only begun to check them.
+  significance: >-
+    Smale settled the generalized Poincaré conjecture in dimensions five and up, Freedman the topological
+    four-dimensional case and Perelman the three-dimensional one, leaving the smooth four-dimensional case
+    as the last open piece of the family.
+  image: null
+  sources:
+  - title: Release history (4 December 2026 entry, family 381)
+    publisher: OpenAI (GitHub, openai/math)
+    url: https://github.com/openai/math/blob/main/history.md
+    kind: primary
+  - title: Exotic four-spheres detected by Khovanov homology (README)
+    publisher: OpenAI (GitHub, openai/math)
+    url: https://raw.githubusercontent.com/openai/math/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/README.md
+    kind: primary
+  - title: OpenAI says its AI disproved the smooth 4D Poincaré conjecture
+    publisher: The Next Web
+    url: https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof
+    kind: news
+  - title: The AI Avalanche Continues to Sweep Over Math
+    publisher: Quanta Magazine
+    url: https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/
+    kind: news
+  notes: >-
+    Added in the 2026-12-14 review, flagged under review. Sizes and checks: Let's Data Science (7 Dec)
+    gives 465 pages and names the Go Check Yourself project as one of three checkers, which also compared
+    the formal statement with the problem; OpenAI's pull request said Lean and Comparator were not run when
+    preparing it. Nature's news story (5 Dec, nature.com/articles/d41586-026-03994-0) could not be opened;
+    as reported by The Next Web it quotes Paul Wedrich ("We've just started to look at the details") and
+    Ciprian Manolescu, and says Levent Alpöge at Anthropic reached similar results without posting them.
+    Quanta says the work also produced a formal proof of Freedman's 1981 theorem. OpenAI's README calls its
+    manuscripts raw research data and warns unformalized results could have issues. The lead paper is 177
+    pages; its Khovanov route is being formalized separately. Upgrade once four-manifold specialists report.
+    No free image found.
