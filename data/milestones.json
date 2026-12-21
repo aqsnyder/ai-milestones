@@ -408,8 +408,8 @@
     "sources": [
       {
         "title": "An Evaluation of MYCIN's Advice (Ch. 31 of Buchanan & Shortliffe, Rule-Based Expert Systems, 1984; edited from JAMA 242:1279-1282, 1979)",
-        "publisher": "Columbia DBMI (book chapter hosted by E. H. Shortliffe)",
-        "url": "https://impact.dbmi.columbia.edu/~ehs7001/Buchanan-Shortliffe-1984/Chapter-31.pdf",
+        "publisher": "Columbia DBMI (book chapter hosted by E. H. Shortliffe; Wayback Machine copy)",
+        "url": "https://web.archive.org/web/20221224182406/https://people.dbmi.columbia.edu/~ehs7001/Buchanan-Shortliffe-1984/Chapter-31.pdf",
         "kind": "paper"
       },
       {
@@ -3293,8 +3293,8 @@
       },
       {
         "title": "Humans beat AI gold-level score at top maths contest (AFP)",
-        "publisher": "AFP, via Citizen Digital",
-        "url": "https://citizen.digital/article/humans-beat-ai-gold-level-score-at-top-maths-contest",
+        "publisher": "AFP, via GMA News",
+        "url": "https://www.gmanetwork.com/news/scitech/technology/953442/humans-beat-ai-gold-level-score-at-top-math-contest/story/",
         "kind": "news"
       },
       {
@@ -4238,6 +4238,12 @@
         "kind": "news"
       },
       {
+        "title": "Anthropic says Claude has settled the invariant subspace problem",
+        "publisher": "The Next Web",
+        "url": "https://thenextweb.com/news/invariant-subspace-problem-anthropic-claude-counterexample",
+        "kind": "news"
+      },
+      {
         "title": "Invariant subspace problem",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Invariant_subspace_problem",
@@ -4352,6 +4358,119 @@
         "title": "The AI Avalanche Continues to Sweep Over Math",
         "publisher": "Quanta Magazine",
         "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+        "kind": "news"
+      }
+    ],
+    "image_credit": null,
+    "diagram_file": null
+  },
+  {
+    "id": "openai-beal-conjecture-proof",
+    "date": "2026-12-14",
+    "title": "OpenAI model's proof of Beal's conjecture passes independent Lean checks",
+    "category": "math",
+    "field": "Number theory",
+    "status": "under-review",
+    "system": "Unreleased internal OpenAI model",
+    "summary": "On 14 December 2026 OpenAI posted four manuscripts from an unreleased internal model, led by a claimed proof of Beal's conjecture: if A^x + B^y = C^z in positive integers with x, y, z all greater than 2, then A, B and C share a prime factor. The equal-exponent case gives a new proof of Fermat's Last Theorem. A separate Lean development proves the central statement by a different argument; MIT mathematician Andrew Sutherland rebuilt it independently (925 modules, about 176,000 lines on top of Mathlib) and reported on 15 December that every kernel, export and comparator check passed, using only Lean's standard axioms. Mathematicians have not yet reviewed the manuscripts themselves.",
+    "significance": "Andrew Beal posed the conjecture in 1993 and offers $1 million, held by the American Mathematical Society, for a peer-reviewed proof; a machine-checked proof of it would also be a second, independent route to Fermat's Last Theorem.",
+    "image": null,
+    "sources": [
+      {
+        "title": "Release history (14 December 2026 entry, family 385)",
+        "publisher": "OpenAI (GitHub, openai/math)",
+        "url": "https://github.com/openai/math/blob/main/history.md",
+        "kind": "primary"
+      },
+      {
+        "title": "Independent checks of OpenAI's Lean proof of Beal's conjecture",
+        "publisher": "Andrew Sutherland (MIT)",
+        "url": "https://math.mit.edu/~drew/beal/",
+        "kind": "primary"
+      },
+      {
+        "title": "Another million-dollar puzzle solved by AI?",
+        "publisher": "Techno-Science.net",
+        "url": "https://www.techno-science.net/en/news/beal-conjecture-ai-proof-million-29958",
+        "kind": "news"
+      },
+      {
+        "title": "OpenAI Releases Model-Generated Proof of Beal's Conjecture",
+        "publisher": "Unite.AI",
+        "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/",
+        "kind": "news"
+      },
+      {
+        "title": "Beal conjecture",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Beal_conjecture",
+        "kind": "reference"
+      }
+    ],
+    "image_credit": null,
+    "diagram_file": null
+  },
+  {
+    "id": "science-breakthrough-2026-ai-mathematics",
+    "date": "2026-12-17",
+    "title": "Science names AI's transformation of mathematics its 2026 Breakthrough of the Year",
+    "category": "science",
+    "field": "Mathematics (recognition)",
+    "system": "AI systems from Anthropic, OpenAI and others",
+    "summary": "On 17 December 2026 the journal Science named AI's transformation of mathematics its Breakthrough of the Year. The citation points to the Claude-assisted, Lean-certified proof of the Riemann hypothesis announced by Levent Alpöge on 20 November, OpenAI's claimed finite-time blowup for Navier–Stokes, the refutations of the Exponential Time Hypothesis reported separately by OpenAI and Anthropic, and the hundreds of AI-generated manuscripts released during the year, while noting that many AI-generated proofs had not been independently verified. Runners-up included the first nuclear clocks and a drug that nearly doubled survival time in metastatic pancreatic cancer.",
+    "significance": "One of science's most visible annual honours went to AI-driven mathematics as a whole, marking the field's own acknowledgement that 2026 changed how mathematics is done.",
+    "image": null,
+    "sources": [
+      {
+        "title": "Breakthrough of the Year: AI's transformation of mathematics",
+        "publisher": "AAAS (EurekAlert! news release)",
+        "url": "https://www.eurekalert.org/news-releases/1155717",
+        "kind": "primary"
+      },
+      {
+        "title": "AI's math revolution named Science's 2026 Breakthrough of the Year, with Chinese advances among runners-up",
+        "publisher": "Xinhua",
+        "url": "https://english.news.cn/20261218/49bd024a6edf4fa4a4754d66a1a10665/c.html",
+        "kind": "news"
+      },
+      {
+        "title": "Science names AI's impact on math its 2026 Breakthrough of the Year",
+        "publisher": "Interesting Engineering",
+        "url": "https://interestingengineering.com/ai-robotics/science-breakthrough-ai-mathematics-riemann-hypothesis",
+        "kind": "news"
+      }
+    ],
+    "image_credit": null,
+    "diagram_file": null
+  },
+  {
+    "id": "openai-bsd-rank-conjecture-proof",
+    "date": "2026-12-19",
+    "title": "OpenAI model claims the rank part of the Birch and Swinnerton-Dyer conjecture",
+    "category": "math",
+    "field": "Number theory",
+    "status": "under-review",
+    "system": "Unreleased internal OpenAI model",
+    "summary": "On 19 December 2026 OpenAI posted four manuscripts from an unreleased internal model, the main one (about 900 pages) claiming the rank equality in the Birch and Swinnerton-Dyer conjecture for every elliptic curve over the rationals: that a curve's rank equals the order of vanishing of its L-function at s = 1. It leaves the conjecture's leading-coefficient formula open in general. Companion manuscripts claim finiteness of Tate–Shafarevich groups and the Tate conjecture for divisors in positive characteristic. Andrew Sutherland of MIT rebuilt the Lean proofs on isolated machines and reported on 20 December that all 48 checks on six formal statements passed, with the weak BSD statement matching Google DeepMind's Formal Conjectures text; no mathematician outside OpenAI has assessed the papers.",
+    "significance": "The Birch and Swinnerton-Dyer conjecture is one of the seven Clay Millennium Prize problems, and the rank statement is its central, best-known half.",
+    "image": null,
+    "sources": [
+      {
+        "title": "Release history (19 December 2026 entry, family 386)",
+        "publisher": "OpenAI (GitHub, openai/math)",
+        "url": "https://github.com/openai/math/blob/main/history.md",
+        "kind": "primary"
+      },
+      {
+        "title": "Independent checks of OpenAI's Lean proofs (weak BSD and related challenges)",
+        "publisher": "Andrew Sutherland (MIT)",
+        "url": "https://math.mit.edu/~drew/openai-bsd/",
+        "kind": "primary"
+      },
+      {
+        "title": "OpenAI says its AI proved the Birch and Swinnerton-Dyer rank conjecture",
+        "publisher": "The Next Web",
+        "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof",
         "kind": "news"
       }
     ],

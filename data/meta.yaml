@@ -1,7 +1,7 @@
 # Read and updated by the weekly review (see MAINTAINING.md).
 
 # Date of the last completed review for new milestones (YYYY-MM-DD).
-last_reviewed: "2026-12-14"
+last_reviewed: "2026-12-21"
 
 # Candidates that are not ready to be added yet, and what would settle them.
 # Re-check each one every week; add it once it clears the bar, or drop it if it fizzles.
@@ -49,7 +49,7 @@ watchlist:
       - https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/
       - https://github.com/openai/math/blob/main/history.md
       - https://wisevoter.com/world/2026/12/12/openai-internal-model-solves-math-problems
-    waiting_for: "Alpöge's proofs to be released, and for OpenAI's Lean proofs to be independently built and their statements checked by the Lean community (as with the Riemann hypothesis entry), plus expert comment. Decide then which results get their own entries; the abc conjecture is the headline."
+    waiting_for: "Alpöge's proofs to be released, and for OpenAI's Lean proofs to be independently built and their statements checked by the Lean community (as with the Riemann hypothesis entry), plus expert comment. Decide then which results get their own entries; the abc conjecture is the headline. Re-checked 2026-12-21: OpenAI's later Beal (14 Dec) and BSD rank (19 Dec) manuscripts, from the same programme, were added as entries after Andrew Sutherland's independent Lean checks (math.mit.edu/~drew/); do the same for the 12 December abc and Dedekind-zeta results once such checks are published. The Next Web says Alpöge's abc proofs were still unreleased as of 11 Dec."
   - candidate: "TU Delft's autonomous drone beats three former Drone Champions League world champions at the A2RL race in Abu Dhabi (April 2025), on organiser-designed hardware and track with a single camera"
     sources:
       - https://mavlab.tudelft.nl/dronerace-defeating-champions/

@@ -3,7 +3,7 @@
 
 **A sourced, illustrated timeline of the moments artificial intelligence crossed a line** — from the first theorem-proving program to Deep Blue, AlphaGo, AlphaStar, protein folding and olympiad gold.
 
-**94 milestones** · 1950–2026 · every entry cites at least two sources · data last changed 2026-12-14 · last reviewed for new milestones 2026-12-14
+**97 milestones** · 1950–2026 · every entry cites at least two sources · data last changed 2026-12-14 · last reviewed for new milestones 2026-12-21
 
 [![Build](https://github.com/aqsnyder/ai-milestones/actions/workflows/build.yml/badge.svg)](https://github.com/aqsnyder/ai-milestones/actions/workflows/build.yml) [![Link check](https://github.com/aqsnyder/ai-milestones/actions/workflows/links.yml/badge.svg)](https://github.com/aqsnyder/ai-milestones/actions/workflows/links.yml)
 
@@ -20,10 +20,10 @@
 - [1990s](#1990s) (5)
 - [2000s](#2000s) (6)
 - [2010s](#2010s) (19)
-- [2020s](#2020s) (47)
+- [2020s](#2020s) (50)
 - [How this repo works](#how-this-repo-works)
 
-**Categories:** ♟️ Games & competitions (27) · 🧮 Mathematics, code & reasoning (31) · 🔬 Science (5) · 👁️ Vision & speech (5) · 💬 Language (9) · 🤖 Robotics & autonomy (10) · 🧱 Foundations (7)
+**Categories:** ♟️ Games & competitions (27) · 🧮 Mathematics, code & reasoning (33) · 🔬 Science (6) · 👁️ Vision & speech (5) · 💬 Language (9) · 🤖 Robotics & autonomy (10) · 🧱 Foundations (7)
 
 ## Humans vs. machines
 
@@ -246,7 +246,7 @@ MYCIN, built at Stanford in the 1970s by Edward Shortliffe with Bruce Buchanan a
 
 **Why it matters:** In a landmark blinded comparison, a rule-based program performed as well as or better than medical specialists, the high point of the expert-system approach that DENDRAL had started in the 1960s.
 
-**Sources:** [An Evaluation of MYCIN's Advice (Ch. 31 of Buchanan & Shortliffe, Rule-Based Expert Systems, 1984; edited from JAMA 242:1279-1282, 1979)](https://impact.dbmi.columbia.edu/~ehs7001/Buchanan-Shortliffe-1984/Chapter-31.pdf) (Columbia DBMI (book chapter hosted by E. H. Shortliffe)) · [Yu et al., MYCIN meningitis therapy evaluation, JAMA 242:1279-1282 (1979)](https://doi.org/10.1001/jama.1979.03300120033020) (JAMA) · [Mycin](https://en.wikipedia.org/wiki/Mycin) (Wikipedia) · [Dendral](https://en.wikipedia.org/wiki/Dendral) (Wikipedia)
+**Sources:** [An Evaluation of MYCIN's Advice (Ch. 31 of Buchanan & Shortliffe, Rule-Based Expert Systems, 1984; edited from JAMA 242:1279-1282, 1979)](https://web.archive.org/web/20221224182406/https://people.dbmi.columbia.edu/~ehs7001/Buchanan-Shortliffe-1984/Chapter-31.pdf) (Columbia DBMI (book chapter hosted by E. H. Shortliffe; Wayback Machine copy)) · [Yu et al., MYCIN meningitis therapy evaluation, JAMA 242:1279-1282 (1979)](https://doi.org/10.1001/jama.1979.03300120033020) (JAMA) · [Mycin](https://en.wikipedia.org/wiki/Mycin) (Wikipedia) · [Dendral](https://en.wikipedia.org/wiki/Dendral) (Wikipedia)
 
 <details><summary>📊 Chart: Prescriptions rated acceptable by outside specialists (10 meningitis cases)</summary><br>
 <img src="assets/diagrams/mycin-meningitis-evaluation.svg" width="460" alt="Bar chart, Prescriptions rated acceptable by outside specialists (10 meningitis cases): MYCIN 65%; Stanford faculty, best 62.5%; Stanford faculty, lowest 42.5%."><br>
@@ -1330,7 +1330,7 @@ At the 66th International Mathematical Olympiad in Queensland, Australia, an adv
 
 **Why it matters:** General-purpose language models, working in plain English without formal tools, crossed the IMO gold threshold a year after the formal-methods silver.
 
-**Sources:** [Advanced version of Gemini with Deep Think officially achieves gold-medal standard at the International Mathematical Olympiad](https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/) (Google DeepMind) · [Google and OpenAI's AI models win milestone gold at global math competition (Reuters)](https://www.cp24.com/news/world/2025/07/21/google-and-openais-ai-models-win-milestone-gold-at-global-math-competition/) (Reuters, via CP24) · [Humans beat AI gold-level score at top maths contest (AFP)](https://citizen.digital/article/humans-beat-ai-gold-level-score-at-top-maths-contest) (AFP, via Citizen Digital) · [OpenAI claims a breakthrough in LLM reasoning on complex math problems](https://the-decoder.com/openai-claims-a-breakthrough-in-llm-reasoning-on-complex-math-problems/) (The Decoder)
+**Sources:** [Advanced version of Gemini with Deep Think officially achieves gold-medal standard at the International Mathematical Olympiad](https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/) (Google DeepMind) · [Google and OpenAI's AI models win milestone gold at global math competition (Reuters)](https://www.cp24.com/news/world/2025/07/21/google-and-openais-ai-models-win-milestone-gold-at-global-math-competition/) (Reuters, via CP24) · [Humans beat AI gold-level score at top maths contest (AFP)](https://www.gmanetwork.com/news/scitech/technology/953442/humans-beat-ai-gold-level-score-at-top-math-contest/story/) (AFP, via GMA News) · [OpenAI claims a breakthrough in LLM reasoning on complex math problems](https://the-decoder.com/openai-claims-a-breakthrough-in-llm-reasoning-on-complex-math-problems/) (The Decoder)
 
 <details><summary>📊 Chart: IMO 2025 scores (out of 42)</summary><br>
 <img src="assets/diagrams/imo-2025-gold-medal-ai.svg" width="460" alt="Bar chart, IMO 2025 scores (out of 42): Gemini Deep Think (graded by the IMO) 35; OpenAI experimental model (graded by ex-medalists) 35."><br>
@@ -1636,7 +1636,7 @@ On 2 December 2026 Anthropic posted a preprint describing a bounded linear opera
 
 **Why it matters:** The Hilbert space case is arguably the best-known open question in operator theory; it had been settled for some other Banach spaces but not for this one, and two 2023 human preprints had claimed the opposite answer.
 
-**Sources:** [A counterexample to the invariant subspace problem on ℓ² (preprint 2612.00240)](https://hexagonmath.org/abs/2612.00240) (Anthropic (via Hexagon Math)) · [The AI Avalanche Continues to Sweep Over Math](https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/) (Quanta Magazine) · [Report on Anthropic's Claude counterexample to the invariant subspace problem (2 Dec 2026)](https://interestingengineering.com/culture/claude-counterexample-hilbert-space-invariant-subspace-problem) (Interesting Engineering) · [Invariant subspace problem](https://en.wikipedia.org/wiki/Invariant_subspace_problem) (Wikipedia)
+**Sources:** [A counterexample to the invariant subspace problem on ℓ² (preprint 2612.00240)](https://hexagonmath.org/abs/2612.00240) (Anthropic (via Hexagon Math)) · [The AI Avalanche Continues to Sweep Over Math](https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/) (Quanta Magazine) · [Report on Anthropic's Claude counterexample to the invariant subspace problem (2 Dec 2026)](https://interestingengineering.com/culture/claude-counterexample-hilbert-space-invariant-subspace-problem) (Interesting Engineering) · [Anthropic says Claude has settled the invariant subspace problem](https://thenextweb.com/news/invariant-subspace-problem-anthropic-claude-counterexample) (The Next Web) · [Invariant subspace problem](https://en.wikipedia.org/wiki/Invariant_subspace_problem) (Wikipedia)
 
 </td></tr></table>
 
@@ -1674,6 +1674,55 @@ On 4 December 2026 OpenAI posted six manuscripts from an unreleased internal mod
 **Why it matters:** Smale settled the generalized Poincaré conjecture in dimensions five and up, Freedman the topological four-dimensional case and Perelman the three-dimensional one, leaving the smooth four-dimensional case as the last open piece of the family.
 
 **Sources:** [Release history (4 December 2026 entry, family 381)](https://github.com/openai/math/blob/main/history.md) (OpenAI (GitHub, openai/math)) · [Exotic four-spheres detected by Khovanov homology (README)](https://raw.githubusercontent.com/openai/math/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/README.md) (OpenAI (GitHub, openai/math)) · [OpenAI says its AI disproved the smooth 4D Poincaré conjecture](https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof) (The Next Web) · [The AI Avalanche Continues to Sweep Over Math](https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/) (Quanta Magazine)
+
+</td></tr></table>
+
+<a id="openai-beal-conjecture-proof"></a>
+<table><tr>
+<td valign="top">
+
+#### 🧮 OpenAI model's proof of Beal's conjecture passes independent Lean checks
+**December 14, 2026** · 🧮 Number theory · *Unreleased internal OpenAI model*
+
+On 14 December 2026 OpenAI posted four manuscripts from an unreleased internal model, led by a claimed proof of Beal's conjecture: if A^x + B^y = C^z in positive integers with x, y, z all greater than 2, then A, B and C share a prime factor. The equal-exponent case gives a new proof of Fermat's Last Theorem. A separate Lean development proves the central statement by a different argument; MIT mathematician Andrew Sutherland rebuilt it independently (925 modules, about 176,000 lines on top of Mathlib) and reported on 15 December that every kernel, export and comparator check passed, using only Lean's standard axioms. Mathematicians have not yet reviewed the manuscripts themselves.
+
+⚠️ **Claim under review:** experts have not yet verified this result.
+
+**Why it matters:** Andrew Beal posed the conjecture in 1993 and offers $1 million, held by the American Mathematical Society, for a peer-reviewed proof; a machine-checked proof of it would also be a second, independent route to Fermat's Last Theorem.
+
+**Sources:** [Release history (14 December 2026 entry, family 385)](https://github.com/openai/math/blob/main/history.md) (OpenAI (GitHub, openai/math)) · [Independent checks of OpenAI's Lean proof of Beal's conjecture](https://math.mit.edu/~drew/beal/) (Andrew Sutherland (MIT)) · [Another million-dollar puzzle solved by AI?](https://www.techno-science.net/en/news/beal-conjecture-ai-proof-million-29958) (Techno-Science.net) · [OpenAI Releases Model-Generated Proof of Beal's Conjecture](https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/) (Unite.AI) · [Beal conjecture](https://en.wikipedia.org/wiki/Beal_conjecture) (Wikipedia)
+
+</td></tr></table>
+
+<a id="science-breakthrough-2026-ai-mathematics"></a>
+<table><tr>
+<td valign="top">
+
+#### 🔬 Science names AI's transformation of mathematics its 2026 Breakthrough of the Year
+**December 17, 2026** · 🔬 Mathematics (recognition) · *AI systems from Anthropic, OpenAI and others*
+
+On 17 December 2026 the journal Science named AI's transformation of mathematics its Breakthrough of the Year. The citation points to the Claude-assisted, Lean-certified proof of the Riemann hypothesis announced by Levent Alpöge on 20 November, OpenAI's claimed finite-time blowup for Navier–Stokes, the refutations of the Exponential Time Hypothesis reported separately by OpenAI and Anthropic, and the hundreds of AI-generated manuscripts released during the year, while noting that many AI-generated proofs had not been independently verified. Runners-up included the first nuclear clocks and a drug that nearly doubled survival time in metastatic pancreatic cancer.
+
+**Why it matters:** One of science's most visible annual honours went to AI-driven mathematics as a whole, marking the field's own acknowledgement that 2026 changed how mathematics is done.
+
+**Sources:** [Breakthrough of the Year: AI's transformation of mathematics](https://www.eurekalert.org/news-releases/1155717) (AAAS (EurekAlert! news release)) · [AI's math revolution named Science's 2026 Breakthrough of the Year, with Chinese advances among runners-up](https://english.news.cn/20261218/49bd024a6edf4fa4a4754d66a1a10665/c.html) (Xinhua) · [Science names AI's impact on math its 2026 Breakthrough of the Year](https://interestingengineering.com/ai-robotics/science-breakthrough-ai-mathematics-riemann-hypothesis) (Interesting Engineering)
+
+</td></tr></table>
+
+<a id="openai-bsd-rank-conjecture-proof"></a>
+<table><tr>
+<td valign="top">
+
+#### 🧮 OpenAI model claims the rank part of the Birch and Swinnerton-Dyer conjecture
+**December 19, 2026** · 🧮 Number theory · *Unreleased internal OpenAI model*
+
+On 19 December 2026 OpenAI posted four manuscripts from an unreleased internal model, the main one (about 900 pages) claiming the rank equality in the Birch and Swinnerton-Dyer conjecture for every elliptic curve over the rationals: that a curve's rank equals the order of vanishing of its L-function at s = 1. It leaves the conjecture's leading-coefficient formula open in general. Companion manuscripts claim finiteness of Tate–Shafarevich groups and the Tate conjecture for divisors in positive characteristic. Andrew Sutherland of MIT rebuilt the Lean proofs on isolated machines and reported on 20 December that all 48 checks on six formal statements passed, with the weak BSD statement matching Google DeepMind's Formal Conjectures text; no mathematician outside OpenAI has assessed the papers.
+
+⚠️ **Claim under review:** experts have not yet verified this result.
+
+**Why it matters:** The Birch and Swinnerton-Dyer conjecture is one of the seven Clay Millennium Prize problems, and the rank statement is its central, best-known half.
+
+**Sources:** [Release history (19 December 2026 entry, family 386)](https://github.com/openai/math/blob/main/history.md) (OpenAI (GitHub, openai/math)) · [Independent checks of OpenAI's Lean proofs (weak BSD and related challenges)](https://math.mit.edu/~drew/openai-bsd/) (Andrew Sutherland (MIT)) · [OpenAI says its AI proved the Birch and Swinnerton-Dyer rank conjecture](https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof) (The Next Web)
 
 </td></tr></table>
 

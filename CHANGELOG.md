@@ -2,6 +2,13 @@
 
 Content changes to the timeline, newest first. Routine rebuilds aren't listed.
 
+## 2026-12-21
+- Added: OpenAI model's proof of Beal's conjecture passes independent Lean checks (14 Dec; flagged under review).
+- Added: OpenAI model claims the rank part of the Birch and Swinnerton-Dyer conjecture (19 Dec; Lean checks passed, flagged under review).
+- Added: Science names AI's transformation of mathematics its 2026 Breakthrough of the Year (17 Dec).
+- Updated: the invariant subspace entry cites The Next Web (Lieblich's reaction, second checker); the Riemann hypothesis entry notes the Breakthrough of the Year.
+- Fixed broken links: the IMO 2025 AFP story now points to GMA News (Citizen Digital returns 502), and the MYCIN chapter to a Wayback Machine copy (the Columbia mirror's certificate has also expired). Timeouts (Turing archive, n-Category Café, ImageNet) left as is.
+
 ## 2026-12-14
 - Added: Claude produces a claimed counterexample to the invariant subspace problem on Hilbert space (Anthropic, 2 Dec; Lean-checked, flagged under review).
 - Added: OpenAI model claims to disprove the smooth four-dimensional Poincaré conjecture (4 Dec; Lean proof of existence of an exotic four-sphere passes outside checks, flagged under review).
