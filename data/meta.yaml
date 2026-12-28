@@ -1,7 +1,7 @@
 # Read and updated by the weekly review (see MAINTAINING.md).
 
 # Date of the last completed review for new milestones (YYYY-MM-DD).
-last_reviewed: "2026-12-21"
+last_reviewed: "2026-12-28"
 
 # Candidates that are not ready to be added yet, and what would settle them.
 # Re-check each one every week; add it once it clears the bar, or drop it if it fizzles.
@@ -50,6 +50,16 @@ watchlist:
       - https://github.com/openai/math/blob/main/history.md
       - https://wisevoter.com/world/2026/12/12/openai-internal-model-solves-math-problems
     waiting_for: "Alpöge's proofs to be released, and for OpenAI's Lean proofs to be independently built and their statements checked by the Lean community (as with the Riemann hypothesis entry), plus expert comment. Decide then which results get their own entries; the abc conjecture is the headline. Re-checked 2026-12-21: OpenAI's later Beal (14 Dec) and BSD rank (19 Dec) manuscripts, from the same programme, were added as entries after Andrew Sutherland's independent Lean checks (math.mit.edu/~drew/); do the same for the 12 December abc and Dedekind-zeta results once such checks are published. The Next Web says Alpöge's abc proofs were still unreleased as of 11 Dec."
+  - candidate: "OpenAI (25 Dec 2026): eight manuscripts claiming the full Birch and Swinnerton-Dyer formula (leading coefficient) for every abelian variety over every number field, strong BSD for elliptic curves over Q, the Sato-Tate law and part of Kato's main conjecture, with Lean formalizations"
+    sources:
+      - https://github.com/openai/math/blob/main/history.md
+      - https://officechai.com/ai/openai-now-claims-the-full-birch-and-swinnerton-dyer-conjecture-days-after-claiming-the-1-million-rank-version/
+    waiting_for: "Independent Lean checks (as Sutherland did for the 19 Dec rank claim) and expert comment; then update the openai-bsd-rank-conjecture-proof entry (title and summary) rather than adding a new one."
+  - candidate: "Google Research's Cogentic (Gemini-based multi-agent system, 18 Dec 2026): eight results including a new exact Cohen-Lenstra case (first since 1971, with Carlo Pagano), the Erdős-Hajnal conjecture for paths, a proven L[1/3] factoring algorithm, a 1/5-approximate Nash equilibrium and breaking the square-root barrier for the log-rank conjecture"
+    sources:
+      - https://research.google/blog/mathematical-proof-discovery-with-gemini
+      - https://modernrobotics.co.uk/articles/ai-maths-breakthroughs-explained-numbers-shadows
+    waiting_for: "Mostly improved bounds or partial cases; Google does not say which results were human-checked and which Lean-checked, and none is peer reviewed. Add only if one (e.g. Erdős-Hajnal for paths, verified by Jung and Lee for P6; Tung H. Nguyen proved all paths concurrently) is treated by experts as resolving a recognised open problem."
   - candidate: "TU Delft's autonomous drone beats three former Drone Champions League world champions at the A2RL race in Abu Dhabi (April 2025), on organiser-designed hardware and track with a single camera"
     sources:
       - https://mavlab.tudelft.nl/dronerace-defeating-champions/

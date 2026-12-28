@@ -4047,8 +4047,11 @@
     (Forbes). Related: Alessandro Masullo's separate, unfinished all-human RH draft (not machine-checked).
     Revisit when a human-readable account appears. Image suggestion: the public-domain portrait of Bernhard
     Riemann on Commons (exact filename not confirmed this review). 2026-12-21: Science named AI's transformation of mathematics its 2026
-    Breakthrough of the Year, citing this proof (see that entry). Scientific American has run "The AI Riemann
-    hypothesis proof is true, independent mathematicians confirm" (not opened, robots); check it next review.
+    Breakthrough of the Year, citing this proof (see that entry). Scientific American's "The AI Riemann
+    hypothesis proof is true, independent mathematicians confirm" (21 Nov; read via its Yahoo copy on 28 Dec)
+    adds nothing beyond the sources here (Sutherland: "the chance that anything is fishy here is
+    approximately zero"). The Conversation (Melissa Lee, via ScienceDaily, 26 Dec) quotes Daniel Litt that
+    the proof is very likely correct; still no human-readable version.
 
 - id: arc-prize-2026-arc-agi-2-grand-prize
   date: '2026-12-04'
@@ -4306,6 +4309,10 @@
     publisher: The Next Web
     url: https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof
     kind: news
+  - title: OpenAI claims another Millennium Prize Problem
+    publisher: Quanta Magazine
+    url: https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/
+    kind: news
   notes: >-
     Added in the 2026-12-21 review, flagged under review. The formal result is "weak BSD" (meromorphic
     continuation and rank); Sutherland's page notes the exports are checked by comparator for statement
@@ -4314,8 +4321,13 @@
     not formalized. The Next Web (20 Dec, written before Sutherland's results were widely reported) says
     OpenAI's pull request was not compiled by the OpenAI staff member who compared statements, and, citing
     The Verge (not opened), that Clay has not accepted the result; Clay requires publication and two years
-    of scrutiny. Ultrathink also summarises Sutherland's checks. Find a stronger secondary source and expert
-    reaction next review. No free image found.
+    of scrutiny. Ultrathink also summarises Sutherland's checks. 2026-12-28: Quanta (21 Dec) reports an
+    896-page manuscript and nearly 2.1 million lines of Lean, verified by Sutherland "among others", and
+    quotes Samit Dasgupta ("a complete shock to many number theorists") and Bartosz Naskręcki ("the deepest
+    discovery in number theory in many years"); experts had not yet gone through the proof in detail. On 25
+    December OpenAI posted eight more manuscripts claiming the full BSD formula for every abelian variety
+    over a number field (on the watchlist until independently checked; OfficeChai, 27 Dec). Clay's 4 Dec
+    update says its principles of correctness and broad understanding still apply. No free image found.
 
 - id: science-breakthrough-2026-ai-mathematics
   date: '2026-12-17'

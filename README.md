@@ -3,7 +3,7 @@
 
 **A sourced, illustrated timeline of the moments artificial intelligence crossed a line** — from the first theorem-proving program to Deep Blue, AlphaGo, AlphaStar, protein folding and olympiad gold.
 
-**97 milestones** · 1950–2026 · every entry cites at least two sources · data last changed 2026-12-21 · last reviewed for new milestones 2026-12-21
+**97 milestones** · 1950–2026 · every entry cites at least two sources · data last changed 2026-12-21 · last reviewed for new milestones 2026-12-28
 
 [![Build](https://github.com/aqsnyder/ai-milestones/actions/workflows/build.yml/badge.svg)](https://github.com/aqsnyder/ai-milestones/actions/workflows/build.yml) [![Link check](https://github.com/aqsnyder/ai-milestones/actions/workflows/links.yml/badge.svg)](https://github.com/aqsnyder/ai-milestones/actions/workflows/links.yml)
 
@@ -1722,7 +1722,7 @@ On 19 December 2026 OpenAI posted four manuscripts from an unreleased internal m
 
 **Why it matters:** The Birch and Swinnerton-Dyer conjecture is one of the seven Clay Millennium Prize problems, and the rank statement is its central, best-known half.
 
-**Sources:** [Release history (19 December 2026 entry, family 386)](https://github.com/openai/math/blob/main/history.md) (OpenAI (GitHub, openai/math)) · [Independent checks of OpenAI's Lean proofs (weak BSD and related challenges)](https://math.mit.edu/~drew/openai-bsd/) (Andrew Sutherland (MIT)) · [OpenAI says its AI proved the Birch and Swinnerton-Dyer rank conjecture](https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof) (The Next Web)
+**Sources:** [Release history (19 December 2026 entry, family 386)](https://github.com/openai/math/blob/main/history.md) (OpenAI (GitHub, openai/math)) · [Independent checks of OpenAI's Lean proofs (weak BSD and related challenges)](https://math.mit.edu/~drew/openai-bsd/) (Andrew Sutherland (MIT)) · [OpenAI says its AI proved the Birch and Swinnerton-Dyer rank conjecture](https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof) (The Next Web) · [OpenAI claims another Millennium Prize Problem](https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/) (Quanta Magazine)
 
 </td></tr></table>
 

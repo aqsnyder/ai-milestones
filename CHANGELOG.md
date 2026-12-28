@@ -2,6 +2,12 @@
 
 Content changes to the timeline, newest first. Routine rebuilds aren't listed.
 
+## 2026-12-28
+- Weekly review: no new entries.
+- Updated: the Birch and Swinnerton-Dyer rank entry cites Quanta (expert reactions, Lean size) and notes OpenAI's 25 Dec claim of the full formula; the Riemann hypothesis entry's notes now cover the Scientific American and The Conversation reports.
+- Watchlist: added OpenAI's full-BSD manuscripts (25 Dec) and Google Research's Cogentic results (18 Dec).
+- Link check: 18 errors were all 503s from Nature and Springer (doi.org, nature.com, link.springer.com, natureasia.com) in one run, a publisher-side outage or block rather than dead links; left as is, along with recurring timeouts.
+
 ## 2026-12-21
 - Added: OpenAI model's proof of Beal's conjecture passes independent Lean checks (14 Dec; flagged under review).
 - Added: OpenAI model claims the rank part of the Birch and Swinnerton-Dyer conjecture (19 Dec; Lean checks passed, flagged under review).
